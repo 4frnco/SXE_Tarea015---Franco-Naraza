@@ -47,3 +47,28 @@ Desde el menú técnico de Odoo comprobé que el modelo se había registrado cor
 ![Modelo en Odoo](capturas/6.png)
 
 
+## Hito 3 · Pantallas
+
+### 7. Menú Taller
+
+Definí en el archivo `views.xml` los menús, las vistas y la acción que permite acceder a las reparaciones. Tras actualizar el módulo, comprobé que aparecía la opción Taller en el menú de aplicaciones.
+
+![Menú Taller](capturas/7.png)
+
+### 8. Validación de campos obligatorios
+
+Intenté guardar una reparación sin introducir el cliente. Odoo impidió guardar el registro porque el campo está definido con `required=True` en el modelo.
+
+![Campo obligatorio](capturas/8.png)
+
+### 9. Formulario de reparación
+
+Creé la reparación REP-001 mediante el formulario, introduciendo los datos del cliente, el equipo, la avería y el presupuesto. Organicé los campos en dos grupos para separar los datos del cliente y los del taller.
+
+![Formulario REP-001](capturas/9.png)
+
+### 10. Lista de reparaciones
+
+Registré las tres reparaciones indicadas en el enunciado y comprobé que se mostraban correctamente en la vista de lista, con sus respectivos estados y presupuestos.
+
+![Lista de reparaciones](capturas/10.png)
