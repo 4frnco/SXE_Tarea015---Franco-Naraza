@@ -1,7 +1,7 @@
 # Tarea 15 · Mi primer módulo
 
 **Alumno:** Franco Naraza Flores  
-**Módulo:** Sistemas de Gestión Empresarial  
+**Módulo:** Sistemas de Xestión Empresarial  
 **Curso:** 2026-2027  
 **Centro:** Daniel Castelao
 
@@ -30,3 +30,20 @@ Generé el módulo `parguela_reparaciones` utilizando el comando `odoo scaffold`
 Modifiqué el manifiesto con los datos del módulo y lo instalé en la base de datos `taller_dev` de Odoo 19. Comprobé que aparecían correctamente mi nombre, la versión y el estado de instalación.
 
 ![Módulo instalado](capturas/4.png)
+
+
+## Hito 2 · Modelo de datos
+
+### 5. Tabla en PostgreSQL
+
+Creé el modelo `parguela.reparacion` en Python y configuré los permisos de acceso para los usuarios internos. Tras reiniciar Odoo y actualizar el módulo, comprobé en pgAdmin que se había generado la tabla `parguela_reparacion` con sus 14 columnas.
+
+![Tabla en PostgreSQL](capturas/5.png)
+
+### 6. Modelo en Odoo
+
+Desde el menú técnico de Odoo comprobé que el modelo se había registrado correctamente. Revisé los campos, sus tipos de datos y que los campos Referencia, Cliente y Estado fueran obligatorios.
+
+![Modelo en Odoo](capturas/6.png)
+
+
